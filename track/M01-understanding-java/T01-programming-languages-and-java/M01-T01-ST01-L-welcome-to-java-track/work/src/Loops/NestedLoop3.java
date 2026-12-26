@@ -1,3 +1,5 @@
+package Loops;
+
 public class NestedLoop3 {
     public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package PracticQuestions;
+
 import java.util.Scanner;
 
 public class PracticeQuestion7 {

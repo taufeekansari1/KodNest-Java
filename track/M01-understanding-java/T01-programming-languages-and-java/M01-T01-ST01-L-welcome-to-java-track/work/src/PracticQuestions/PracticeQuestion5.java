@@ -1,3 +1,5 @@
+package PracticQuestions;
+
 public class PracticeQuestion5 {
     public static void main(String[] args) {
         int table = 7;

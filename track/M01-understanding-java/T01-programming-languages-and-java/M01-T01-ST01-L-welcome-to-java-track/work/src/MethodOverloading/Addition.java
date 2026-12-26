@@ -17,4 +17,8 @@ public class Addition {
         return a + b;
     }
 
+    double add(double a, double b, double c) {
+        return a + b + c;
+    }
+
 }

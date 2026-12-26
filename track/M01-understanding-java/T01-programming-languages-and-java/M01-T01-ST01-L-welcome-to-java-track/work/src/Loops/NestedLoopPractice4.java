@@ -1,7 +1,9 @@
+package Loops;
+
 public class NestedLoopPractice4 {
     public static void main(String[] args) {
         outer: for (int i = 1; i <= 5; i++) {
-            inner: for (int j = 1; j <= 5; j++) {
+            for (int j = 1; j <= 5; j++) {
                 if (i == 3) { // If i is equal to 3, break the outer loop
                     break outer;
                 }
